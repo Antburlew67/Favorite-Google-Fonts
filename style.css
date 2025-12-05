@@ -1,0 +1,35 @@
+body {
+    background: #004C54;
+    background: linear-gradient(110deg, rgba(0, 76, 84, 1) 13%, rgba(0, 0, 0, 1) 55%, rgba(76, 187, 23, 1) 100%);
+    padding: 50px;
+}
+
+.libertinus-keyboard-regular {
+    font-family: "Libertinus Keyboard", system-ui;
+    font-size: 50px;
+}
+
+
+.nabla {
+    font-family: "Nabla";
+    font-size: 50px;
+}
+
+.bungee-spice-regular {
+    font-family: "Bungee Spice", sans-serif;
+    font-size: 50px;
+}
+
+.rubik-puddles-regular {
+    font-family: "Rubik Puddles", system-ui;
+    font-size: 50px;
+}
+
+.faster-one-regular {
+    font-family: "Faster One", system-ui;
+    font-size: 50px;
+}
+
+.header {
+    font-size: 150px;
+}
